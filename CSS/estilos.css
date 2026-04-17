@@ -1,0 +1,16 @@
+/* 1. Clase para centrar el texto general del cuerpo o encabezados */
+.textocentrado{
+text-align: center;
+}
+/*2. Clase para dejar el footer fijo a pie de página con la posición corregida*/
+.footer-fijo {
+    text-align: right;
+    position: fixed;
+    bottom: 0; 
+    width: 100%;
+}
+/*3. Resaltar texto para que sea más notorio en este caso en los títulos*/
+.texto-resaltado {
+    font-weight: bold;
+    color: #003B57; 
+}
